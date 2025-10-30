@@ -1,0 +1,4 @@
+Titre du Projet : Chatbot LLM Spécialisé pour l'Administration Publique Marocaine
+Description : Assistant conversationnel basé sur un LLM affiné pour répondre aux questions citoyennes sur les procédures administratives, formulaires et démarches. Intégrer le RAG pour des réponses actuelles et multilingues (français/arabe/amazigh).
+Technologies suggérées : Python (LangChain), OpenAI API, React, PostgreSQL
+Thèmes Principaux : LLMs spécifiques, Citoyenneté Intelligente, Gestion publique web et intelligente
